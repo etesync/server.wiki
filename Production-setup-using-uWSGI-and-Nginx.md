@@ -150,6 +150,7 @@ uwsgi --ini uwsgi.ini
 You now have a working EteSync server over HTTP.
 Don't forget to change `allowed_hosts` to your domain name in `etesync-server.ini` and to set `server_name` to your domain name in `/etc/nginx-sites-available/etesync.conf`.
 
-An optional next step is to have your uWSGI run automatically at boot.
+An optional next step is to have your uWSGI run automatically at boot. More explanation can be found here: [Run uWSGI at boot](../Run-uWSGI-at-boot)
+
 It is also *highly* recommended **to enable SSL for your EteSync server!**
-More info on both of these can be found in the wiki.
+A page detailing SSL setup can be found here: [Setup HTTPS for EteSync](../Setup-HTTPS-for-EteSync)
