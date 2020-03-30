@@ -5,3 +5,4 @@
   * [Run uWSGI at boot](./Run-uWSGI-at-boot)
   * [Setup HTTPS for EteSync](./Setup-HTTPS-for-EteSync)
 * [Migration from SQLite to PostgreSQL](./Migration-from-SQLite-to-PostgreSQL)
+* [Backups](./Backups)
