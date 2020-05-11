@@ -59,4 +59,4 @@ If you're on a different machine than the one running the server, surf to it's l
 If this works, congratulations!
 You now have a functioning Django application.
 
-**Using this server in production is not recommended, so please continue to [this page](../Production-setup-using-uWSGI-and-Nginx) to set up a proper deployment.**
+**Using this server in production is not recommended, so please continue to [this page](https://github.com/etesync/server/wiki/Production-setup-using-uWSGI-and-Nginx) to set up a proper deployment.**
