@@ -80,7 +80,7 @@ server {
     client_max_body_size 75M;   # adjust to taste
 
     location /static {
-        alias /path/to/server_skeleton/static # Project's static files
+        alias /path/to/server_skeleton/static; # Project's static files
     }
 
     # Finally, send all non-media requests to the Django server.
