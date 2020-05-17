@@ -19,7 +19,7 @@ Installation of uWSGI is easily done via pip.
 Root needs access to uWSGI later, so install it as superuser.
 
 ```
-sudo pip3 install wsgi
+sudo pip3 install uwsgi
 ```
 
 ### Testing uWSGI
