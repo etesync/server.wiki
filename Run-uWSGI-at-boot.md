@@ -22,9 +22,9 @@ Next, copy this to `/etc/systemd/system`.
 By also enabling it, it will launch at boot.
 
 ```
-cp etesync_server.service /etc/systemd/system
-sudo systemd start etesync_server
-sudo systemd enable etesync_server
+sudo cp etesync_server.service /etc/systemd/system
+sudo systemctl start etesync_server
+sudo systemctl enable etesync_server
 ```
 
 Check to see if it worked!
