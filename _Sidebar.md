@@ -5,7 +5,7 @@
   * [Run uWSGI at boot](./Run-uWSGI-at-boot)
   * [Setup HTTPS for EteSync](./Setup-HTTPS-for-EteSync)
 * Setting up an Etebase Server (EteSync v2)
-  * [Basic Setup](./Basic-Setup-Etebase-(EteSync-v2))
+  * [Basic Setup Etebase](./Basic-Setup-Etebase-(EteSync-v2))
   * [Production setup using Daphne and Nginx](./Production-setup-using-Daphne-and-Nginx)
   * [Run Daphne at boot](./Run-Daphne-at-boot)
   * [Setup HTTPS for Etebase](./Setup-HTTPS-for-Etebase)
