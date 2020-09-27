@@ -8,6 +8,6 @@
   * [Basic Setup](./Basic-Setup-Etebase-(EteSync-v2))
   * [Production setup using Daphne and Nginx](./Production-setup-using-Daphne-and-Nginx)
   * [Run Daphne at boot](./Run-Daphne-at-boot)
-  * [Setup HTTPS for Etebase](./Setup-HTTPS-for-EteSync-2.0)
+  * [Setup HTTPS for Etebase](./Setup-HTTPS-for-Etebase)
 * [Migration from SQLite to PostgreSQL](./Migration-from-SQLite-to-PostgreSQL)
 * [Backups](./Backups)
