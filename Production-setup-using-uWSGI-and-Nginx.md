@@ -154,3 +154,5 @@ An optional next step is to have your uWSGI run automatically at boot. More expl
 
 It is also *highly* recommended **to enable SSL for your EteSync server!**
 A page detailing SSL setup can be found here: [Setup HTTPS for EteSync](https://github.com/etesync/server/wiki/Setup-HTTPS-for-EteSync)
+
+If you already want to test out the EteSync applications, be sure to use the ones in [the Etebase announcement blog post](https://blog.etesync.com/etesync-2-0-ready-for-testers/) as the official ones might not have been updated yet.
