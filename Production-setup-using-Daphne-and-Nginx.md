@@ -106,7 +106,7 @@ After restarting Nginx and launching Daphne (on port 8001), you should be able t
 $ sudo cp etebase_nginx.conf /etc/nginx/sites-available/
 $ sudo ln -s /etc/nginx/sites-available/etebase_nginx.conf /etc/nginx/sites-enabled/etebase_nginx.conf
 $ systemctl restart nginx
-$ daphne -b 0.0.0.0 -p 8000 etebase_server.asgi:application
+$ daphne -b 0.0.0.0 -p 8001 etebase_server.asgi:application
 ```
 
 If you encounter any errors, the Nginx log is located in `/var/log/nginx/error.log`.
