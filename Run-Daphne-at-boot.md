@@ -25,10 +25,10 @@ Next, copy this to `/etc/systemd/system/`.
 By also enabling it, it will launch at boot.
 
 ```
-$ sudo cp etesync_server.service /etc/systemd/system
-$ sudo systemctl start etesync_server
-$ sudo systemctl enable etesync_server
+$ sudo cp etebase_server.service /etc/systemd/system
+$ sudo systemctl start etebase_server
+$ sudo systemctl enable etebasec_server
 ```
 
 Check to see if it worked!
-If it didn't work, use the command `sudo systemd status etesync_server` to see what went wrong.
+If it didn't work, use the command `sudo systemd status etebase_server` to see what went wrong.
