@@ -16,8 +16,8 @@ $ git clone https://github.com/etesync/server etebase
 $ cd etebase
 $ git checkout etebase
 
-$ virtualenv -p python3 venv  # If doesn't work, try: virtualenv3 venv
-$ source venv/bin/activate
+$ virtualenv -p python3 .venv  # If doesn't work, try: virtualenv3 .venv
+$ source .venv/bin/activate
 
 $ pip3 install -r requirements.txt
 ```
