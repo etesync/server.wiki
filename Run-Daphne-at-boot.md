@@ -27,7 +27,7 @@ By also enabling it, it will launch at boot.
 ```
 $ sudo cp etebase_server.service /etc/systemd/system
 $ sudo systemctl start etebase_server
-$ sudo systemctl enable etebasec_server
+$ sudo systemctl enable etebase_server
 ```
 
 Check to see if it worked!
