@@ -79,8 +79,8 @@ server {
     # max upload size
     client_max_body_size 75M;   # adjust to taste
 
-    location /static {
-        alias /path/to/etebase; # Project's static files
+    location /static/ {
+        alias /path/to/etebase/static/; # Project's static files
     }
 
     location / {
