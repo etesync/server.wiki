@@ -31,4 +31,4 @@ $ sudo systemctl enable etebase_server
 ```
 
 Check to see if it worked!
-If it didn't work, use the command `sudo systemd status etebase_server` to see what went wrong.
+If it didn't work, use the command `sudo systemctl status etebase_server` to see what went wrong.
