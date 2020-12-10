@@ -1,9 +1,4 @@
 * [Home](./Home)
-* Setting up an EteSync v1 Server
-  * [Basic Setup](./Basic-Setup)
-  * [Production setup using uWSGI and Nginx](./Production-setup-using-uWSGI-and-Nginx)
-  * [Run uWSGI at boot](./Run-uWSGI-at-boot)
-  * [Setup HTTPS for EteSync](./Setup-HTTPS-for-EteSync)
 * Setting up an Etebase Server (EteSync v2)
   * [Basic Setup Etebase](./Basic-Setup-Etebase-(EteSync-v2))
   * [Production setup using Daphne and Nginx](./Production-setup-using-Daphne-and-Nginx)
