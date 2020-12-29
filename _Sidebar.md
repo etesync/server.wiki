@@ -1,7 +1,7 @@
 * [Home](./Home)
 * Setting up an Etebase Server (EteSync v2)
   * [Basic Setup Etebase](./Basic-Setup-Etebase-(EteSync-v2))
-  * [Production setup using Nginx](./Production-setup-using--Nginx)
+  * [Production setup using Nginx](./Production-setup-using-Nginx)
   * [Run uvicorn at boot](./Run-uvicorn-at-boot)
   * [Setup HTTPS for Etebase](./Setup-HTTPS-for-Etebase)
 * [Migration from SQLite to PostgreSQL](./Migration-from-SQLite-to-PostgreSQL)
