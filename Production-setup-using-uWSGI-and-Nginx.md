@@ -1,3 +1,7 @@
+## Disclaimer
+
+uWSGI is no longer supported by Etebase. This page is only here for legacy reasons.
+
 ## uWSGI
 
 It's not a good idea to just run the basic debug server and expose it to the outside world.
