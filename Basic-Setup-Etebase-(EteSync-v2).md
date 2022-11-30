@@ -1,6 +1,6 @@
 This guide details an initial setup of an Etebase server.
 It is specifically written for Ubuntu/Debian, but you should be able to use it as a guide for different systems as well.
- Etebase is EteSync v2. For more information, read [the blog post announcing it](https://blog.etesync.com/etesync-2-0-ready-for-testers/).
+Etebase is EteSync v2. For more information, read [the blog post announcing it](https://blog.etesync.com/etesync-2-0-ready-for-testers/).
 
 This guide assumes that you have basic knowledge of domains in order to set up your own domain.
 
