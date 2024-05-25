@@ -108,8 +108,8 @@ upstream etebase {
 
 ```
 
-This will create a file socket at `/tmp/etebase_server.sock`.
-Now, we change the way we run Uvicorn to use the same file socket.
+This will instruct nginx to connect to a file socket at `/tmp/etebase_server.sock`.
+Now, we change the way we run Uvicorn to create this file socket.
 
 
 ```
