@@ -36,7 +36,7 @@ Open the file, and set allowed hosts to `*`. (Note: this is just for testing pur
 
 It should now look like this:
 
-```
+```ini
 [global]
 secret_file = secret.txt
 debug = false
