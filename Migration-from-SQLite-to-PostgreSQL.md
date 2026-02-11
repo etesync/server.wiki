@@ -11,7 +11,7 @@ name = db.sqlite3
 and using the Django style in `etesync_server/settings.py` with the block :
 
 ```python
-    DATABASES = {  
+DATABASES = {  
     'default': {    
         'ENGINE': 'django.db.backends.sqlite3',  
         'NAME': os.environ.get('ETESYNC_DB_PATH',  
