@@ -2,19 +2,23 @@ SQLite is the default storage backend setup.
 
 It's configured both in the default `etesync-server.ini` file with the following block
 
-    [database]
-    engine = django.db.backends.sqlite3
-    name = db.sqlite3
+```ini
+[database]
+engine = django.db.backends.sqlite3
+name = db.sqlite3
+```
 
 and using the Django style in `etesync_server/settings.py` with the block :
 
+```python
     DATABASES = {  
-        'default': {    
-            'ENGINE': 'django.db.backends.sqlite3',  
-            'NAME': os.environ.get('ETESYNC_DB_PATH',  
-                                   `os.path.join(BASE_DIR, 'db.sqlite3')),  
-        }
+    'default': {    
+        'ENGINE': 'django.db.backends.sqlite3',  
+        'NAME': os.environ.get('ETESYNC_DB_PATH',  
+                               `os.path.join(BASE_DIR, 'db.sqlite3')),  
     }
+}
+```
 
 As the app is based on Django, it can be used with PostgreSQL as a storage backend easily. And if you have started to store some data in EteSync, you will have to migrate your date from SQLite to PostgreSQL. 
 
@@ -26,7 +30,7 @@ First make sure the server is stopped.
 
 Just copy the SQLite database somewhere safe, juste in case :)
 
-`cp db.sqlite3 /path/to/somwhere/safe/`
+`cp db.sqlite3 /path/to/somewhere/safe/`
 
 ### Dump your data
 
