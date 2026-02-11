@@ -43,11 +43,13 @@ You will end up with a file of several megabytes if you already have some data s
 
 You will need to setup a database to hold your data.
 
-    sudo su - postgres
-    createuser -P etesync # that will ask you to enter a password
-    createdb -O etesync
-    # depending on your existing configuration you might have to edit pg_hba.conf to allow the connection from etesync server
-    exit
+```shell
+sudo su - postgres
+createuser -P etesync # that will ask you to enter a password
+createdb -O etesync
+# depending on your existing configuration you might have to edit pg_hba.conf to allow the connection from etesync server
+exit
+```
 
 ### Configure EteSync for PostgreSQL
 
@@ -56,26 +58,30 @@ Either load your venv and pip install psycopg2 or add psycopg2 to your requireme
 
 Either using the .ini configuration file
 
-    [database]
-    engine = django.db.backends.postgresql
-    name = etesync
-    user = etesync
-    password = etesync
-    host = 127.0.0.1
-    port = 5432
+```ini
+[database]
+engine = django.db.backends.postgresql
+name = etesync
+user = etesync
+password = etesync
+host = 127.0.0.1
+port = 5432
+```
 
 Or using Django style configuration.
 
-    DATABASES = {
-        'default': {
-            'ENGINE': 'django.db.backends.postgresql',
-            'NAME': 'etesync',
-            'USER': 'etesync',
-            'PASSWORD': 'etesync', # you have to put the password you chose earlier during the user creation
-            'HOST': '127.0.0.1',   # that's if you PostgreSQL database is on the same host as your EteSync server
-            'PORT': '5432',        
-        }
+```python
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'etesync',
+        'USER': 'etesync',
+        'PASSWORD': 'etesync', # you have to put the password you chose earlier during the user creation
+        'HOST': '127.0.0.1',   # that's if you PostgreSQL database is on the same host as your EteSync server
+        'PORT': '5432',        
     }
+}
+```
 
 ### Initialize the PostgreSQL database 
 
