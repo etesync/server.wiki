@@ -37,7 +37,7 @@ Now we need to configure Nginx, using a configuration file.
 Create a new file called `etebase_nginx.conf` and paste the following into it.
 Don't forget to change `server_name` and the path to `/static`.
 
-```
+```nginx
 # etebase_nginx.conf
 
 # the upstream component nginx needs to connect to
@@ -98,14 +98,12 @@ A more elegant solution would be to expose the application using a Unix file soc
 Change `/etc/nginx/sites-available/etebase_nginx.conf` to accept file sockets by commenting in `server unix:///tmp/etebase_server.sock;` and commenting out `server 127.0.0.1:8001;`.
 The first part should now look like this:
 
-```
-
+```nginx
 # the upstream component nginx needs to connect to
 upstream etebase {
     server unix:///tmp/etebase_server.sock; # for a file socket
     # server 127.0.0.1:8001; # for a web port socket (we'll use this first)
 }
-
 ```
 
 This will instruct nginx to connect to a file socket at `/tmp/etebase_server.sock`.
